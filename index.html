@@ -1,195 +1,246 @@
 <!DOCTYPE html>
+
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Tukanon</title>
+<title>TUKANON</title>
+<meta name="description" content="Tukanon - Pop Rock">
 
-    <meta name="description" content="Tukanon - Pop Rock">
+<!-- Font Awesome -->
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+<style>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+    * {
+        box-sizing: border-box;
+    }
 
-        html,
-        body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-        }
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100%;
+    }
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            color: white;
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        text-align: center;
+        background: black;
+    }
 
-            background-image: url("tukanon.jpg");
-            background-position: center;
-            background-size: cover;
-            background-repeat: no-repeat;
+    .escena {
+        position: relative;
 
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
+        width: 100%;
+        min-height: 100vh;
 
-            position: relative;
-        }
+        overflow: hidden;
+    }
 
-        /* Capa oscura sobre la fotografía */
-        body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.45);
-            z-index: 0;
-        }
+    .fondo {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        display: block;
+
+        z-index: 0;
+    }
+
+
+    .oscurecer {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100%;
+
+        background: rgba(0, 0, 0, 0.45);
+
+        z-index: 1;
+
+        pointer-events: none;
+    }
+
+    .overlay {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        display: block;
+
+        z-index: 2;
+
+        pointer-events: none;
+    }
+
+    .contenido {
+        position: fixed;
+
+        z-index: 3;
+        
+        bottom: 0;
+        left: 0;
+
+        width: 100%;
+
+        padding: 0 30px 20px;
+    }
+
+
+    .descripcion {
+        font-size: 1.3rem;
+
+        max-width: 800px;
+
+        margin: 0 auto 35px;
+    }
+
+    .redes {
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 15px;
+    }
+
+
+    .redes a {
+        color: white;
+
+        font-size: 1.5rem;
+        text-decoration: none;
+
+        width: 45px;
+        height: 45px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        border: 1px solid rgba(255, 255, 255, 0.7);
+
+        border-radius: 50%;
+
+        transition:
+            background-color 0.25s ease,
+            color 0.25s ease,
+            transform 0.25s ease;
+    }
+
+
+    .redes a:hover {
+        background-color: white;
+        color: black;
+        transform: scale(1.1);
+    }
+
+
+    @media (max-width: 600px) {
 
         .contenido {
-            position: relative;
-            z-index: 1;
-            padding: 30px;
-        }
-
-        h1 {
-            font-size: 5rem;
-            font-weight: 700;
-            letter-spacing: 6px;
-            margin: 0 0 10px;
+            padding-top: 15vh;
+            padding-left: 20px;
+            padding-right: 20px;
         }
 
         .descripcion {
-            font-size: 1.3rem;
-            margin: 0 0 35px;
+            font-size: 1.1rem;
         }
 
         .redes {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 25px;
+            gap: 18px;
         }
 
         .redes a {
-            color: white;
-            font-size: 2rem;
-            text-decoration: none;
+            width: 50px;
+            height: 50px;
 
-            width: 55px;
-            height: 55px;
-
-            display: flex;
-            justify-content: center;
-            align-items: center;
-
-            border: 1px solid rgba(255, 255, 255, 0.7);
-            border-radius: 50%;
-
-            transition:
-                background-color 0.25s ease,
-                color 0.25s ease,
-                transform 0.25s ease;
+            font-size: 1.7rem;
         }
+    }
 
-        .redes a:hover {
-            background-color: white;
-            color: black;
-            transform: scale(1.1);
-        }
+</style>
 
-        .email {
-            margin-top: 30px;
-        }
-
-        .email a {
-            color: white;
-            text-decoration: none;
-            font-size: 1rem;
-            opacity: 0.9;
-        }
-
-        .email a:hover {
-            text-decoration: underline;
-        }
-
-        .email i {
-            margin-right: 8px;
-        }
-
-        @media (max-width: 600px) {
-
-            h1 {
-                font-size: 3.5rem;
-                letter-spacing: 4px;
-            }
-
-            .descripcion {
-                font-size: 1.1rem;
-            }
-
-            .redes {
-                gap: 18px;
-            }
-
-            .redes a {
-                width: 50px;
-                height: 50px;
-                font-size: 1.7rem;
-            }
-        }
-    </style>
 </head>
 
 <body>
 
+<div class="escena">
+
+    <img src="tukanon.jpg"
+         class="fondo"
+         alt="">
+
+    <div class="oscurecer"></div>
+
+    <img src="gardena.png"
+         class="overlay"
+         alt="">
+
     <main class="contenido">
 
-        <h1>TUKANON</h1>
-
         <p class="descripcion">
-            Zeberion eta Artean sortutako musika taldea gara eta Arratia Sound estiloa defendatzen dugu oholtza gainean.
+            Zeberion eta Artean sortutako musika taldea gara eta
+            Arratia Sound estiloa defendatzen dugu oholtza gainean.
         </p>
+
 
         <div class="redes">
 
             <a href="https://www.instagram.com/tukanon.taldea/"
                target="_blank"
-               rel="noopener noreferrer" 
+               rel="noopener noreferrer"
                aria-label="Instagram">
+
                 <i class="fa-brands fa-instagram"></i>
+
             </a>
+
 
             <a href="https://www.facebook.com/tukanon.taldea"
                target="_blank"
                rel="noopener noreferrer"
                aria-label="Facebook">
+
                 <i class="fa-brands fa-facebook-f"></i>
+
             </a>
+
 
             <a href="https://www.youtube.com/@Tukanontaldea"
                target="_blank"
                rel="noopener noreferrer"
                aria-label="YouTube">
+
                 <i class="fa-brands fa-youtube"></i>
-            </a>
 
-        </div>
-
-        <div class="email">
-            Harremanetarako: <a href="mailto:info@tukanon.eus">
-                <i class="fa-solid fa-envelope"></i>
-                info@tukanon.eus
             </a>
+            
+            <a href="mailto:info@tukanon.eus" aria-label="Correo electrónico"> <i class="fa-solid fa-envelope"></i> </a>            
+
         </div>
 
     </main>
+
+</div>
 
 </body>
 
