@@ -1,0 +1,304 @@
+    * {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100%;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        text-align: center;
+        background: black;
+    }
+
+    .escena {
+        position: relative;
+
+        width: 100%;
+        min-height: 100vh;
+
+        overflow: hidden;
+    }
+
+    .fondo {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        display: block;
+
+        z-index: 0;
+    }
+
+
+    .oscurecer {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100%;
+
+        background: rgba(0, 0, 0, 0.05);
+
+        z-index: 1;
+
+        pointer-events: none;
+    }
+
+    .overlay {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        display: block;
+
+        z-index: 2;
+
+        pointer-events: none;
+    }
+
+    .contenido {
+        position: fixed;
+
+        z-index: 3;
+        
+        bottom: 0;
+        left: 0;
+
+        width: 100%;
+
+        padding: 0 30px 20px;
+    }
+
+
+    .descripcion {
+        font-size: 1.3rem;
+
+        max-width: 800px;
+
+        margin: 0 auto 35px;
+    }
+
+    .redes {
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 15px;
+    }
+
+
+    .redes a {
+        color: white;
+
+        font-size: 1.5rem;
+        text-decoration: none;
+
+        width: 45px;
+        height: 45px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        border: 1px solid rgba(255, 255, 255, 0.7);
+
+        border-radius: 50%;
+
+        transition:
+            background-color 0.25s ease,
+            color 0.25s ease,
+            transform 0.25s ease;
+    }
+
+
+    .redes a:hover {
+        background-color: white;
+        color: black;
+        transform: scale(1.1);
+    }
+
+
+    @media (max-width: 600px) {
+
+        .contenido {
+            padding-top: 15vh;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        .descripcion {
+            font-size: 1.1rem;
+        }
+
+        .redes {
+            gap: 18px;
+        }
+
+        .redes a {
+            width: 50px;
+            height: 50px;
+
+            font-size: 1.7rem;
+        }
+    }
+
+/* =================================
+   ABESTIAK
+   ================================= */
+
+.canciones {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 20px 180px;
+}
+
+.canciones h1 {
+    font-size: 2.5rem;
+    margin: 20px 0 40px;
+    /*text-transform: uppercase*/;
+}
+
+.lista-canciones {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 650px;
+}
+
+.lista-canciones li {
+    margin: 12px 0;
+}
+
+.lista-canciones a {
+    display: block;
+    padding: 18px 20px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+
+    border: 1px solid rgba(255,255,255,0.5);
+    background: rgba(0,0,0,0.45);
+
+    transition: background-color 0.25s ease;
+}
+
+.lista-canciones a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+
+/* =================================
+   LETRAK
+   ================================= */
+
+.letra {
+    position: relative;
+    z-index: 3;
+
+    width: min(90%, 750px);
+    margin: 0 auto;
+    padding: 35px 30px 180px;
+
+    text-align: center;
+    font-size: 1.15rem;
+    line-height: 1.9;
+
+    background: rgba(0,0,0,0.75);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 5px;
+}
+
+.letra h1 {
+    font-size: 2rem;
+    margin: 0 0 35px;
+}
+
+.letra p {
+    margin: 0 0 25px;
+}
+
+
+/* =================================
+   NABIGAZIOA
+   ================================= */
+.volver {
+    position: relative;
+    z-index: 3;
+
+    display: inline-block;
+    margin: 25px 0 180px;
+    padding: 12px 22px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 4px;
+
+    background: rgba(0,0,0,0.35);
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.volver:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* =================================
+   TELEFONOETAN ondo ikusteko
+   ================================= */
+
+@media (max-width: 600px) {
+
+    .canciones {
+        padding-top: 30px;
+        padding-bottom: 200px;
+    }
+
+    .canciones h1 {
+        font-size: 2rem;
+    }
+
+    .lista-canciones a {
+        font-size: 1.1rem;
+        padding: 16px;
+    }
+
+    .letra {
+        width: 94%;
+        padding: 25px 18px 200px;
+        font-size: 1rem;
+    }
+
+    .letra h1 {
+        font-size: 1.6rem;
+    }
+}

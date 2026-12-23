@@ -1,183 +1,17 @@
 <!DOCTYPE html>
 
-<html lang="es">
+<html lang="eu">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tukanon musika taldea - Arratia Sound">
 
 <title>TUKANON</title>
-<meta name="description" content="Tukanon - Pop Rock">
 
-<!-- Font Awesome -->
-<link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
-
-<style>
-
-    * {
-        box-sizing: border-box;
-    }
-
-    html,
-    body {
-        margin: 0;
-        padding: 0;
-        width: 100%;
-        min-height: 100%;
-    }
-
-    body {
-        font-family: Arial, Helvetica, sans-serif;
-        color: white;
-        text-align: center;
-        background: black;
-    }
-
-    .escena {
-        position: relative;
-
-        width: 100%;
-        min-height: 100vh;
-
-        overflow: hidden;
-    }
-
-    .fondo {
-        position: absolute;
-
-        top: 0;
-        left: 0;
-
-        width: 100%;
-        height: auto;
-
-        display: block;
-
-        z-index: 0;
-    }
-
-
-    .oscurecer {
-        position: absolute;
-
-        top: 0;
-        left: 0;
-
-        width: 100%;
-        height: 100%;
-
-        background: rgba(0, 0, 0, 0.45);
-
-        z-index: 1;
-
-        pointer-events: none;
-    }
-
-    .overlay {
-        position: absolute;
-
-        top: 0;
-        left: 0;
-
-        width: 100%;
-        height: auto;
-
-        display: block;
-
-        z-index: 2;
-
-        pointer-events: none;
-    }
-
-    .contenido {
-        position: fixed;
-
-        z-index: 3;
-        
-        bottom: 0;
-        left: 0;
-
-        width: 100%;
-
-        padding: 0 30px 20px;
-    }
-
-
-    .descripcion {
-        font-size: 1.3rem;
-
-        max-width: 800px;
-
-        margin: 0 auto 35px;
-    }
-
-    .redes {
-        display: flex;
-
-        justify-content: center;
-        align-items: center;
-
-        gap: 15px;
-    }
-
-
-    .redes a {
-        color: white;
-
-        font-size: 1.5rem;
-        text-decoration: none;
-
-        width: 45px;
-        height: 45px;
-
-        display: flex;
-        justify-content: center;
-        align-items: center;
-
-        border: 1px solid rgba(255, 255, 255, 0.7);
-
-        border-radius: 50%;
-
-        transition:
-            background-color 0.25s ease,
-            color 0.25s ease,
-            transform 0.25s ease;
-    }
-
-
-    .redes a:hover {
-        background-color: white;
-        color: black;
-        transform: scale(1.1);
-    }
-
-
-    @media (max-width: 600px) {
-
-        .contenido {
-            padding-top: 15vh;
-            padding-left: 20px;
-            padding-right: 20px;
-        }
-
-        .descripcion {
-            font-size: 1.1rem;
-        }
-
-        .redes {
-            gap: 18px;
-        }
-
-        .redes a {
-            width: 50px;
-            height: 50px;
-
-            font-size: 1.7rem;
-        }
-    }
-
-</style>
+<!-- Font Awesome icono ezagunak margozteko (insta, spottify, ...) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+<link rel="stylesheet" href="estiloa.css">
 
 </head>
 
@@ -187,7 +21,7 @@
 
     <img src="tukanon.jpg"
          class="fondo"
-         alt="">
+         alt="TUKANON">
 
     <div class="oscurecer"></div>
 
