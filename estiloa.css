@@ -26,7 +26,6 @@
 
         overflow: hidden;
 		
-		background-image: var(--imagen-fondo);
 		background-position: center top;
 		background-size: 100% auto;
 		background-repeat: repeat-y;
